@@ -1,0 +1,656 @@
+Geography ID,City,Region,Postal Code
+1,Houston,Central,77095
+2,Naperville,Central,60540
+3,Philadelphia,East,19143
+4,Henderson,South,42420
+5,Athens,South,30605
+6,Los Angeles,West,90049
+7,Huntsville,Central,77340
+8,Laredo,Central,78041
+9,Springfield,South,22153
+10,Dover,East,19901
+11,San Francisco,West,94109
+12,Mount Pleasant,South,29464
+13,Newark,East,43055
+14,Bossier City,South,71111
+15,Philadelphia,East,19140
+16,Roswell,South,30076
+17,Philadelphia,East,19134
+18,Springfield,West,97477
+19,Scottsdale,West,85254
+20,Jonesboro,South,72401
+21,Westland,Central,48185
+22,Smyrna,South,37167
+23,Miami,South,33180
+24,Toronto,East,M7A
+25,Lafayette,Central,47905
+26,Las Vegas,West,89115
+27,Rapid City,Central,57701
+28,Alexandria,South,22304
+29,San Diego,West,92037
+30,New York City,East,10024
+31,Detroit,Central,48234
+32,Mission Viejo,West,92691
+33,Green Bay,Central,54302
+34,Saint Petersburg,South,33710
+35,Seattle,West,98105
+36,Escondido,West,92025
+37,San Diego,West,92024
+38,Romeoville,Central,60441
+39,Chesapeake,South,23320
+40,Linden,East,7036
+41,North Las Vegas,West,89031
+42,Columbia,Central,65203
+43,Concord,West,94521
+44,Seattle,West,98103
+45,Dallas,Central,75220
+46,Chicago,Central,60653
+47,Lubbock,Central,79424
+48,Arlington,Central,76017
+49,Richmond,Central,47374
+50,Woodstock,Central,60098
+51,Moreno Valley,West,92553
+52,El Paso,Central,79907
+53,Medford,West,97504
+54,Columbus,East,43229
+55,Elmhurst,Central,60126
+56,Seattle,West,98115
+57,Houston,Central,77036
+58,New York City,East,10035
+59,New York City,East,10009
+60,Philadelphia,East,19120
+61,Wilmington,South,28403
+62,Margate,South,33063
+63,Columbia,South,29203
+64,Yonkers,East,10701
+65,Des Moines,West,98198
+66,Denver,West,80219
+67,Royal Oak,Central,48073
+68,Richmond,South,40475
+69,Roseville,West,95661
+70,Calgary,West,T2C
+71,Huntington Beach,West,92646
+72,Logan,West,84321
+73,Jacksonville,South,32216
+74,Tampa,South,33614
+75,Raleigh,South,27604
+76,Lakeville,Central,55044
+77,Jackson,South,39212
+78,Dallas,Central,75217
+79,San Francisco,West,94110
+80,Burbank,West,91505
+81,Lakeland,South,33801
+82,Knoxville,South,37918
+83,Hamilton,East,45011
+84,Asheville,South,28806
+85,Tucson,West,85705
+86,Portage,Central,46368
+87,Greensboro,South,27405
+88,Delray Beach,South,33445
+89,Los Angeles,West,90036
+90,Fresno,West,93727
+91,San Francisco,West,94122
+92,Pomona,West,91767
+93,Springfield,East,45503
+94,Des Moines,Central,50315
+95,Albuquerque,West,87105
+96,Plano,Central,75023
+97,Brownsville,Central,78521
+98,Long Beach,East,11561
+99,Apple Valley,Central,55124
+100,Chicago,Central,60610
+101,Vallejo,West,94591
+102,Revere,East,2151
+103,Virginia Beach,South,23464
+104,Los Angeles,West,90008
+105,Detroit,Central,48205
+106,Lafayette,South,70506
+107,Dearborn Heights,Central,48127
+108,Decatur,Central,62521
+109,Los Angeles,West,90004
+110,Lancaster,East,17602
+111,Mobile,South,36608
+112,Marietta,South,30062
+113,Decatur,South,35601
+114,Toledo,East,43615
+115,Glendale,West,85301
+116,Chandler,West,85224
+117,Lewiston,West,83501
+118,Great Falls,West,59405
+119,Austin,Central,78745
+120,Redondo Beach,West,90278
+121,Lodi,West,95240
+122,Bloomington,Central,47401
+123,Baltimore,East,21215
+124,San Jose,West,95123
+125,Arlington,South,22204
+126,Los Angeles,West,90045
+127,Houston,Central,77070
+128,Troy,East,12180
+129,San Gabriel,West,91776
+130,Jamestown,East,14701
+131,Memphis,South,38109
+132,Lake Charles,South,70601
+133,Rochester,East,14609
+134,Louisville,South,40214
+135,Appleton,Central,54915
+136,Middletown,East,6457
+137,Jackson,Central,49201
+138,San Antonio,Central,78207
+139,Freeport,Central,61032
+140,Lawrence,East,1841
+141,Toronto,East,M3C
+142,Kent,West,98031
+143,Fort Worth,Central,76106
+144,Watertown,East,13601
+145,Milwaukee,Central,53209
+146,Franklin,East,2038
+147,Hialeah,South,33012
+148,West Jordan,West,84084
+149,Oakland,West,94601
+150,Eau Claire,Central,54703
+151,Akron,East,44312
+152,Cleveland,East,44105
+153,Midland,Central,48640
+154,Dover,East,3820
+155,San Marcos,Central,78666
+156,Vancouver,West,V6Z
+157,Montreal,East,H1A
+158,Bellevue,West,98006
+159,Chicago,Central,60623
+160,Murray,West,84107
+161,San Diego,West,92105
+162,Buffalo Grove,Central,60089
+163,Richmond,South,23223
+164,Little Rock,South,72209
+165,Lakewood,East,8701
+166,Orem,West,84057
+167,Aurora,Central,60505
+168,Peoria,Central,61604
+169,Bristol,South,37620
+170,Los Angeles,West,90032
+171,Harrisonburg,South,22801
+172,Mishawaka,Central,46544
+173,Hempstead,East,11550
+174,Newark,East,19711
+175,Halifax,East,B3H
+176,Lawton,Central,73505
+177,Waynesboro,South,22980
+178,Meriden,East,6450
+179,Pueblo,West,81001
+180,Chester,East,19013
+181,Phoenix,West,85023
+182,Minneapolis,Central,55407
+183,Louisville,West,80027
+184,Concord,South,28027
+185,Salem,West,97301
+186,Southaven,South,38671
+187,Cincinnati,East,45231
+188,New York City,East,10011
+189,Deltona,South,32725
+190,Plainfield,East,7060
+191,Aurora,West,80013
+192,Palm Coast,South,32137
+193,El Cajon,West,92020
+194,Buffalo,East,14215
+195,Hackensack,East,7601
+196,Niagara Falls,East,14304
+197,League City,Central,77573
+198,Sioux Falls,Central,57103
+199,New Rochelle,East,10801
+200,Bristol,East,6010
+201,Riverside,West,92503
+202,Omaha,Central,68104
+203,Atlanta,South,30318
+204,Draper,West,84020
+205,Apopka,South,32712
+206,Charlotte,South,28205
+207,Springfield,Central,65807
+208,Bangor,East,4401
+209,Pleasant Grove,West,84062
+210,Texas City,Central,77590
+211,Trenton,Central,48183
+212,Vacaville,West,95687
+213,Toronto,East,M5H
+214,Woodstock,South,30188
+215,Hollywood,South,33021
+216,Fairfield,East,6824
+217,Dallas,Central,75081
+218,Columbus,South,31907
+219,Montreal,East,H1B
+220,Hampton,South,23666
+221,Lakewood,East,44107
+222,Saint Charles,Central,63301
+223,North Miami,South,33161
+224,Grand Rapids,Central,49505
+225,Oceanside,East,11572
+226,Billings,West,59102
+227,Owensboro,South,42301
+228,Miami,South,33178
+229,Santa Fe,West,87505
+230,Fayetteville,South,72701
+231,Bowling Green,East,43402
+232,Tulsa,Central,74133
+233,Oswego,Central,60543
+234,Santa Clara,West,95051
+235,Pasco,West,99301
+236,Tyler,Central,75701
+237,Macon,South,31204
+238,Lowell,East,1852
+239,Lancaster,East,43130
+240,Detroit,Central,48227
+241,Greenville,South,27834
+242,Gresham,West,97030
+243,Clifton,East,7011
+244,Montreal,East,H1C
+245,Oxnard,West,93030
+246,Olathe,Central,66062
+247,Cary,South,27511
+248,Fairfield,East,45014
+249,Odessa,Central,79762
+250,Tempe,West,85281
+251,Corpus Christi,Central,78415
+252,Chula Vista,West,91911
+253,Long Beach,West,90805
+254,Columbia,East,21044
+255,Bloomington,Central,61701
+256,Toronto,East,M2N
+257,Garland,Central,75043
+258,Boca Raton,South,33433
+259,Houston,Central,77041
+260,Mesquite,Central,75150
+261,Fayetteville,South,28314
+262,Clarksville,South,37042
+263,Boynton Beach,South,33437
+264,Reno,West,89502
+265,Evanston,Central,60201
+266,Durham,South,27707
+267,Calgary,West,T1Y
+268,Edmonton,West,T5A
+269,Indianapolis,Central,46203
+270,Jacksonville,South,28540
+271,Manteca,West,95336
+272,Pasadena,West,91104
+273,Edmonds,West,98026
+274,Mount Vernon,East,10550
+275,Everett,East,2149
+276,Concord,East,3301
+277,Parma,East,44134
+278,Beaumont,Central,77705
+279,Montgomery,South,36116
+280,Texarkana,South,71854
+281,Lakewood,West,90712
+282,Vancouver,West,V6G
+283,Newport News,South,23602
+284,Rancho Cucamonga,West,91730
+285,Rock Hill,South,29730
+286,Fort Lauderdale,South,33311
+287,Garden City,Central,67846
+288,Columbus,Central,47201
+289,Cranston,East,2920
+290,Lorain,East,44052
+291,Avondale,West,85323
+292,Mason,East,45040
+293,Orange,East,7050
+294,Portland,West,97206
+295,Medina,East,44256
+296,Irving,Central,75061
+297,Nashville,South,37211
+298,Wausau,Central,54401
+299,Redding,West,96003
+300,Reading,East,19601
+301,Madison,Central,53711
+302,Carrollton,Central,75007
+303,Pasadena,Central,77506
+304,Johnson City,South,37604
+305,Manhattan,Central,66502
+306,Moorhead,Central,56560
+307,Cedar Hill,Central,75104
+308,Des Plaines,Central,60016
+309,Franklin,Central,53132
+310,Provo,West,84604
+311,Wilmington,East,19805
+312,Salt Lake City,West,84106
+313,Coon Rapids,Central,55433
+314,Monroe,South,71203
+315,Bolingbrook,Central,60440
+316,Sacramento,West,95823
+317,Saint Louis,Central,63116
+318,St. John's,East,A0A
+319,Woonsocket,East,2895
+320,Brentwood,West,94513
+321,Utica,East,13501
+322,Tigard,West,97224
+323,Freeport,East,11520
+324,Skokie,Central,60076
+325,Orlando,South,32839
+326,Clinton,East,20735
+327,Sandy Springs,South,30328
+328,Moncton,East,E1A
+329,Oklahoma City,Central,73120
+330,Vancouver,West,V6B
+331,Gilbert,West,85234
+332,Olympia,West,98502
+333,Mesa,West,85204
+334,Caldwell,West,83605
+335,Marion,East,43302
+336,Florence,South,35630
+337,Columbia,South,38401
+338,Grand Prairie,Central,75051
+339,Thornton,West,80229
+340,Vancouver,West,V5K
+341,Port Arthur,Central,77642
+342,Colorado Springs,West,80906
+343,Beverly,East,1915
+344,Anaheim,West,92804
+345,Saint Charles,Central,60174
+346,Kent,East,44240
+347,Cottage Grove,Central,55016
+348,Quebec City,East,G1B
+349,Taylor,Central,48180
+350,Charlottetown,East,C0A
+351,Providence,East,2908
+352,Baytown,Central,77520
+353,Woodbury,Central,55125
+354,Park Ridge,Central,60068
+355,Bartlett,South,38134
+356,Bozeman,West,59715
+357,West Palm Beach,South,33407
+358,Rome,East,13440
+359,Suffolk,South,23434
+360,Kenosha,Central,53142
+361,Perth Amboy,East,8861
+362,Hot Springs,South,71901
+363,Las Cruces,West,88001
+364,Sterling Heights,Central,48310
+365,Leominster,East,1453
+366,Altoona,East,16602
+367,Coppell,Central,75019
+368,Bethlehem,East,18018
+369,New Castle,Central,47362
+370,Plantation,South,33317
+371,Chico,West,95928
+372,Lehi,West,84043
+373,Auburn,South,36830
+374,San Bernardino,West,92404
+375,Lancaster,West,93534
+376,Huntsville,South,35810
+377,Thousand Oaks,West,91360
+378,Florence,South,29501
+379,Covington,West,98042
+380,Coral Springs,South,33065
+381,Miami,South,33142
+382,Normal,Central,61761
+383,Lansing,Central,48911
+384,Spokane,West,99207
+385,Norwich,East,6360
+386,Norfolk,Central,68701
+387,Farmington,West,87401
+388,Mcallen,Central,78501
+389,New Albany,Central,47150
+390,Santa Maria,West,93454
+391,Daytona Beach,South,32114
+392,Washington,East,20016
+393,Troy,East,45373
+394,Tinley Park,Central,60477
+395,Allen,Central,75002
+396,Cuyahoga Falls,East,44221
+397,Camarillo,West,93010
+398,Wilson,South,27893
+399,Frankfort,Central,60423
+400,Wichita,Central,67212
+401,Haltom City,Central,76117
+402,Manchester,East,6040
+403,Paterson,East,7501
+404,Pocatello,West,83201
+405,Lewiston,East,4240
+406,Peoria,West,85345
+407,Layton,West,84041
+408,East Point,South,30344
+409,Smyrna,South,30080
+410,Carol Stream,Central,60188
+411,Holyoke,East,1040
+412,Vineland,East,8360
+413,Amarillo,Central,79109
+414,Bakersfield,West,93309
+415,Port Saint Lucie,South,34952
+416,Highland Park,Central,60035
+417,South Bend,Central,46614
+418,Hattiesburg,South,39401
+419,Kirkwood,Central,63122
+420,Boise,West,83704
+421,Redmond,West,97756
+422,Eagan,Central,55122
+423,Yucaipa,West,92399
+424,New Bedford,East,2740
+425,Florence,South,41042
+426,Allentown,East,18103
+427,Murrieta,West,92563
+428,Bedford,Central,76021
+429,Holland,Central,49423
+430,Charlottesville,South,22901
+431,Rochester,Central,55901
+432,Tamarac,South,33319
+433,La Quinta,West,92253
+434,Redlands,West,92374
+435,Auburn,East,13021
+436,North Charleston,South,29406
+437,Lincoln Park,Central,48146
+438,Quincy,East,2169
+439,Oceanside,West,92054
+440,Franklin,South,37064
+441,Dubuque,Central,52001
+442,Broken Arrow,Central,74012
+443,Rockford,Central,61107
+444,Murfreesboro,South,37130
+445,Bayonne,East,7002
+446,Cambridge,East,2138
+447,Quincy,Central,62301
+448,Hillsboro,West,97123
+449,Rockville,East,20852
+450,Warner Robins,South,31088
+451,Ann Arbor,Central,48104
+452,Santa Barbara,West,93101
+453,Noblesville,Central,46060
+454,Mount Pleasant,Central,48858
+455,Orland Park,Central,60462
+456,Sparks,West,89431
+457,Salinas,West,93905
+458,Conway,South,72032
+459,Monroe,South,28110
+460,Burlington,East,05401
+461,Lawrence,Central,46226
+462,Roseville,Central,55113
+463,Helena,West,59601
+464,Lebanon,South,37087
+465,Rio Rancho,West,87124
+466,Frisco,Central,75034
+467,Morristown,East,7960
+468,Jackson,South,38301
+469,Lake Elsinore,West,92530
+470,Pembroke Pines,South,33024
+471,Champaign,Central,61821
+472,Dearborn,Central,48126
+473,Santa Ana,West,92704
+474,Tallahassee,South,32303
+475,Temecula,West,92592
+476,Costa Mesa,West,92627
+477,Glenview,Central,60025
+478,Bullhead City,West,86442
+479,Lindenhurst,East,11757
+480,Superior,Central,54880
+481,Dublin,East,43017
+482,Visalia,West,93277
+483,Missoula,West,59801
+484,Gaithersburg,East,20877
+485,Longview,West,98632
+486,Westfield,East,7090
+487,Gulfport,South,39503
+488,Atlantic City,East,8401
+489,Sierra Vista,West,85635
+490,Chattanooga,South,37421
+491,Belleville,East,7109
+492,La Crosse,Central,54601
+493,Round Rock,Central,78664
+494,Andover,East,1810
+495,Milford,East,6460
+496,Harlingen,Central,78550
+497,Redwood City,West,94061
+498,Bryan,Central,77803
+499,Malden,East,2148
+500,Littleton,West,80122
+501,Saint Peters,Central,63376
+502,Norman,Central,73071
+503,Grapevine,Central,76051
+504,Gastonia,South,28052
+505,Vancouver,West,V6E
+506,Jefferson City,Central,65109
+507,San Clemente,West,92672
+508,Hesperia,West,92345
+509,Henderson,West,89015
+510,Encinitas,West,92024
+511,Salem,South,24153
+512,Yuma,West,85364
+513,Waterbury,East,6708
+514,Warwick,East,2886
+515,Passaic,East,7055
+516,Parker,West,80134
+517,Longmont,West,80501
+518,York,East,17403
+519,Roseville,Central,48066
+520,Broomfield,West,80020
+521,Winnipeg,Central,R0H
+522,Bowling Green,South,42104
+523,Pensacola,South,32503
+524,Hendersonville,South,37075
+525,West Allis,Central,53214
+526,Kenner,South,70065
+527,Davis,West,95616
+528,Edinburg,Central,78539
+529,Fort Collins,West,80525
+530,Pharr,Central,78577
+531,Sheboygan,Central,53081
+532,Englewood,West,80112
+533,Waco,Central,76706
+534,Waukesha,Central,53186
+535,Georgetown,South,40324
+536,Cedar Rapids,Central,52402
+537,Saint Paul,Central,55106
+538,Thomasville,South,27360
+539,Wheeling,Central,60090
+540,Stockton,West,95207
+541,Arvada,West,80004
+542,Twin Falls,West,83301
+543,Laguna Niguel,West,92677
+544,Marlborough,East,1752
+545,Redmond,West,98052
+546,Woodland,West,95695
+547,Regina,West,S0G
+548,Iowa City,Central,52240
+549,La Porte,Central,46350
+550,Lake Forest,West,92630
+551,Coral Gables,South,33134
+552,The Colony,Central,75056
+553,Marysville,West,98270
+554,La Porte,Central,77571
+555,Winnipeg,Central,R3R
+556,Bridgeton,East,8302
+557,San Luis Obispo,West,93405
+558,Conroe,Central,77301
+559,Urbandale,Central,50322
+560,Eugene,West,97405
+561,Cheyenne,West,82001
+562,Arlington Heights,Central,60004
+563,Auburn,West,98002
+564,Vancouver,West,98661
+565,Burlington,South,27217
+566,Carlsbad,West,88220
+567,Edmond,Central,73034
+568,Montebello,West,90640
+569,Shelton,East,6484
+570,East Orange,East,7017
+571,Overland Park,Central,66212
+572,Hickory,South,28601
+573,San Angelo,Central,76903
+574,Marion,Central,52302
+575,Morgan Hill,West,95037
+576,Murray,South,42071
+577,Antioch,West,94509
+578,Richardson,Central,75080
+579,Fremont,Central,68025
+580,Greenwood,Central,46142
+581,Homestead,South,33030
+582,Torrance,West,90503
+583,Apple Valley,West,92307
+584,Goldsboro,South,27534
+585,Nashua,East,3060
+586,Deer Park,Central,77536
+587,Tuscaloosa,South,35401
+588,Ormond Beach,South,32174
+589,Keller,Central,76248
+590,Hoover,South,35244
+591,Muskogee,Central,74403
+592,Rogers,South,72756
+593,Pompano Beach,South,33068
+594,Fairfield,West,94533
+595,Oak Park,Central,48237
+596,New Brunswick,East,8901
+597,Greeley,West,80634
+598,Kissimmee,South,34741
+599,Sanford,South,32771
+600,Danville,Central,61832
+601,Westminster,West,92683
+602,Mansfield,Central,76063
+603,Fargo,Central,58103
+604,Laurel,East,20707
+605,Bellingham,West,98226
+606,Missouri City,Central,77489
+607,Pearland,Central,77581
+608,Rochester Hills,Central,48307
+609,Maple Grove,Central,55369
+610,Chapel Hill,South,27514
+611,Commerce City,West,80022
+612,Wheeling,East,26003
+613,Citrus Heights,West,95610
+614,Pico Rivera,West,90660
+615,San Mateo,West,94403
+616,Waterloo,Central,50701
+617,Elkhart,Central,46514
+618,Loveland,West,80538
+619,Inglewood,West,90301
+620,La Mesa,West,91941
+621,Modesto,West,95351
+622,Independence,Central,64055
+623,Clovis,West,88101
+624,Grand Island,Central,68801
+625,Melbourne,South,32935
+626,Pine Bluff,South,71603
+627,Saint Cloud,Central,56301
+628,Miramar,South,33023
+629,Mentor,East,44060
+630,Meridian,West,83642
+631,Danville,West,94526
+632,Springdale,South,72762
+633,Sunnyvale,West,94086
+634,Coachella,West,92236
+635,Aberdeen,Central,57401
+636,Jupiter,South,33458
+637,Dublin,West,94568
+638,Grove City,East,43123
+639,Elyria,East,44035
+640,Hagerstown,East,21740
+641,Saginaw,Central,48601
+642,College Station,Central,77840
+643,Ontario,West,91761
+644,Renton,West,98059
+645,Canton,Central,48187
+646,Summerville,South,29483
+647,Gladstone,Central,64118
+648,Whittier,West,90604
+649,Abilene,Central,79605
+650,Burlington,Central,52601
+651,Palatine,Central,60067
+652,Oak Park,Central,60302
+653,Port Orange,South,32127
+654,Danbury,East,6810
+655,Everett,West,98208
